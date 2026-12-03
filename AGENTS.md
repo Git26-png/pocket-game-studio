@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- ApexQuiz stores all progress in browser localStorage (src/lib/progress.ts) — user explicitly requested on-device saving; no backend.
+- Notes-to-quiz generation is a local heuristic (src/lib/generator.ts), no AI calls, so it works offline and free.
+- PWA is manifest-only (public/manifest.json + icons); no service worker, to keep previews safe.
+- Dark neon theme is the only theme: tokens live in :root of src/styles.css.
